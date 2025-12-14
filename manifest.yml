@@ -1,0 +1,20 @@
+modules:
+  jira:projectPage:
+    - key: workload-health-coach-hello-world-project-page
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: Workload Health Coach
+  function:
+    - key: resolver
+      handler: index.handler
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+app:
+  runtime:
+    name: nodejs22.x
+    memoryMB: 256
+    architecture: arm64
+  id: ari:cloud:ecosystem::app/82b274d9-8b08-41b1-999c-9b6b5f2afe83
